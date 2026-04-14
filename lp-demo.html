@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用語集 | Web開発パーツ見本</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-lp-demo">
+
+  <!-- サイトヘッダー -->
+  <header>
+    <div class="header-inner">
+      <a class="site-title" href="index.html">用語集</a>
+      <nav>
+        <a href="index.html">トップ</a>
+        <a href="webapp.html">Web開発</a>
+        <a href="it.html">IT用語</a>
+        <a href="programming.html">プログラミング</a>
+        <a href="lp-demo.html" class="active nav-demo-btn">Web開発パーツ見本</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ページ説明 -->
+  <section class="lp-intro">
+    <div class="lp-intro-inner">
+      <p class="page-intro__eyebrow">LP Demo</p>
+      <h1>Web開発パーツ見本</h1>
+      <p class="page-intro__desc">各パーツにカーソルを置くと、そのパーツの名称が表示されます。</p>
+    </div>
+  </section>
+
+  <!-- LP デモ本体 -->
+  <div class="lp-demo-wrap">
+    <div class="lp-canvas">
+
+      <!-- ==============================
+           ナビゲーション / ヘッダー
+           ============================== -->
+      <header class="demo-header" data-tooltip="ヘッダー">
+        <div class="demo-header__logo" data-tooltip="ロゴ">SampleLP</div>
+        <nav class="demo-nav" data-tooltip="グローバルナビゲーション">
+          <a href="#" class="demo-nav__link" data-tooltip="ナビゲーションリンク">ホーム</a>
+          <a href="#" class="demo-nav__link" data-tooltip="ナビゲーションリンク">サービス</a>
+          <a href="#" class="demo-nav__link" data-tooltip="ナビゲーションリンク">料金</a>
+          <a href="#" class="demo-nav__link" data-tooltip="ナビゲーションリンク">お問い合わせ</a>
+        </nav>
+        <button class="demo-btn demo-btn--primary demo-btn--sm" data-tooltip="CTAボタン（ヘッダー）">無料で始める</button>
+      </header>
+
+      <!-- ==============================
+           ヒーローセクション
+           ============================== -->
+      <section class="demo-hero" data-tooltip="ヒーローセクション">
+        <div class="demo-hero__inner">
+          <p class="demo-hero__eyebrow" data-tooltip="キャッチコピー（サブテキスト）">Powered by modern web tech</p>
+          <h1 class="demo-hero__heading" data-tooltip="メインビジュアル見出し（H1）">あなたのビジネスを<br>次のステージへ</h1>
+          <p class="demo-hero__sub" data-tooltip="リード文">シンプルで強力なツールで、チームの生産性を最大化します。今すぐ無料で体験してみましょう。</p>
+          <div class="demo-hero__actions">
+            <button class="demo-btn demo-btn--primary demo-btn--lg" data-tooltip="プライマリボタン（メインCTA）">無料トライアルを始める</button>
+            <button class="demo-btn demo-btn--outline demo-btn--lg" data-tooltip="アウトラインボタン（サブCTA）">デモを見る</button>
+          </div>
+          <p class="demo-hero__note" data-tooltip="補足テキスト">クレジットカード不要 · 14日間無料</p>
+        </div>
+        <div class="demo-hero__image" data-tooltip="ヒーロー画像（イメージ）">
+          <div class="demo-placeholder-img">イメージ画像</div>
+        </div>
+      </section>
+
+      <!-- ==============================
+           パンくずリスト
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">パンくずリスト</div>
+        <nav aria-label="breadcrumb">
+          <ol class="demo-breadcrumb" data-tooltip="パンくずリスト（ブレッドクラム）">
+            <li class="demo-breadcrumb__item" data-tooltip="パンくずリスト項目"><a href="#">ホーム</a></li>
+            <li class="demo-breadcrumb__item" data-tooltip="パンくずリスト項目"><a href="#">サービス</a></li>
+            <li class="demo-breadcrumb__item demo-breadcrumb__item--active" data-tooltip="現在のページ（アクティブ項目）">料金プラン</li>
+          </ol>
+        </nav>
+      </div>
+
+      <!-- ==============================
+           ボタン各種
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">ボタン</div>
+        <div class="demo-row demo-row--wrap">
+          <button class="demo-btn demo-btn--primary" data-tooltip="プライマリボタン">プライマリ</button>
+          <button class="demo-btn demo-btn--secondary" data-tooltip="セカンダリボタン">セカンダリ</button>
+          <button class="demo-btn demo-btn--outline" data-tooltip="アウトラインボタン">アウトライン</button>
+          <button class="demo-btn demo-btn--ghost" data-tooltip="ゴーストボタン">ゴースト</button>
+          <button class="demo-btn demo-btn--danger" data-tooltip="デンジャーボタン（危険な操作用）">削除</button>
+          <span class="demo-tooltip-wrap" data-tooltip="無効化ボタン（disabled）">
+            <button class="demo-btn demo-btn--primary" disabled>無効</button>
+          </span>
+          <button class="demo-btn demo-btn--icon" data-tooltip="アイコンボタン" aria-label="検索">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </button>
+          <button class="demo-btn demo-btn--primary demo-btn--loading" data-tooltip="ローディングボタン">
+            <span class="demo-spinner"></span>処理中…
+          </button>
+        </div>
+      </div>
+
+      <!-- ==============================
+           バッジ / ラベル
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">バッジ / ラベル</div>
+        <div class="demo-row demo-row--wrap">
+          <span class="demo-badge demo-badge--blue" data-tooltip="バッジ（情報）">新機能</span>
+          <span class="demo-badge demo-badge--green" data-tooltip="バッジ（成功）">完了</span>
+          <span class="demo-badge demo-badge--yellow" data-tooltip="バッジ（警告）">確認中</span>
+          <span class="demo-badge demo-badge--red" data-tooltip="バッジ（エラー）">エラー</span>
+          <span class="demo-badge demo-badge--gray" data-tooltip="バッジ（中立）">下書き</span>
+          <span class="demo-tag" data-tooltip="タグ">タグ</span>
+          <span class="demo-tag" data-tooltip="タグ">カテゴリ</span>
+        </div>
+      </div>
+
+      <!-- ==============================
+           アラート / 通知
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">アラート / 通知</div>
+        <div class="demo-alerts">
+          <div class="demo-alert demo-alert--info" data-tooltip="インフォアラート（情報通知）">
+            <span class="demo-alert__icon">ℹ</span>
+            <span>システムメンテナンスを12月1日に実施予定です。</span>
+          </div>
+          <div class="demo-alert demo-alert--success" data-tooltip="サクセスアラート（成功通知）">
+            <span class="demo-alert__icon">✓</span>
+            <span>保存が完了しました。</span>
+          </div>
+          <div class="demo-alert demo-alert--warning" data-tooltip="ワーニングアラート（警告通知）">
+            <span class="demo-alert__icon">⚠</span>
+            <span>パスワードの有効期限が近づいています。</span>
+          </div>
+          <div class="demo-alert demo-alert--error" data-tooltip="エラーアラート（エラー通知）">
+            <span class="demo-alert__icon">✕</span>
+            <span>送信中にエラーが発生しました。もう一度お試しください。</span>
+          </div>
+          <div class="demo-toast" data-tooltip="トースト通知（一時的なポップアップ）">
+            <span>✓</span>変更を保存しました
+            <button class="demo-toast__close" data-tooltip="閉じるボタン（×）">×</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           タブ
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">タブ</div>
+        <div class="demo-tabs" data-tooltip="タブコンポーネント">
+          <div class="demo-tabs__nav" data-tooltip="タブナビゲーション">
+            <button class="demo-tab demo-tab--active" data-tab="tab1" data-tooltip="タブ（アクティブ）">概要</button>
+            <button class="demo-tab" data-tab="tab2" data-tooltip="タブ">機能</button>
+            <button class="demo-tab" data-tab="tab3" data-tooltip="タブ">料金</button>
+            <button class="demo-tab" data-tab="tab4" data-tooltip="タブ">FAQ</button>
+          </div>
+          <div class="demo-tabs__content">
+            <div class="demo-tab-panel demo-tab-panel--active" id="tab1" data-tooltip="タブパネル（コンテンツ領域）">
+              <p>このサービスはチームの生産性向上を目的としたプロジェクト管理ツールです。直感的なUIで誰でも簡単に使い始めることができます。</p>
+            </div>
+            <div class="demo-tab-panel" id="tab2" data-tooltip="タブパネル（コンテンツ領域）">
+              <p>タスク管理・カレンダー連携・チャット機能など、開発に必要な機能を一通り揃えています。</p>
+            </div>
+            <div class="demo-tab-panel" id="tab3" data-tooltip="タブパネル（コンテンツ領域）">
+              <p>フリープラン・スタンダードプラン・エンタープライズプランの3種類からお選びいただけます。</p>
+            </div>
+            <div class="demo-tab-panel" id="tab4" data-tooltip="タブパネル（コンテンツ領域）">
+              <p>よくある質問はこちらにまとめています。解決しない場合はお問い合わせください。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           フォーム
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">フォーム</div>
+        <form class="demo-form" onsubmit="return false;" data-tooltip="フォーム">
+
+          <div class="demo-form-row">
+            <!-- テキストボックス -->
+            <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+              <label class="demo-label" data-tooltip="ラベル">お名前</label>
+              <input type="text" class="demo-input" placeholder="山田 太郎" data-tooltip="テキストボックス（テキスト入力欄）">
+            </div>
+            <!-- メールアドレス -->
+            <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+              <label class="demo-label" data-tooltip="ラベル">メールアドレス</label>
+              <input type="email" class="demo-input" placeholder="example@mail.com" data-tooltip="メールアドレス入力欄">
+            </div>
+          </div>
+
+          <div class="demo-form-row">
+            <!-- パスワード -->
+            <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+              <label class="demo-label" data-tooltip="ラベル">パスワード</label>
+              <div class="demo-input-icon-wrap" data-tooltip="アイコン付き入力欄">
+                <input type="password" class="demo-input demo-input--icon" placeholder="8文字以上" data-tooltip="パスワード入力欄">
+                <span class="demo-input-icon" data-tooltip="入力欄アイコン">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+            <!-- セレクトボックス -->
+            <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+              <label class="demo-label" data-tooltip="ラベル">プラン</label>
+              <select class="demo-select" data-tooltip="セレクトボックス（ドロップダウン）">
+                <option value="">選択してください</option>
+                <option>フリープラン</option>
+                <option>スタンダード</option>
+                <option>エンタープライズ</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- テキストエリア -->
+          <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+            <label class="demo-label" data-tooltip="ラベル">お問い合わせ内容</label>
+            <textarea class="demo-textarea" rows="3" placeholder="ご質問・ご要望をご記入ください" data-tooltip="テキストエリア（複数行テキスト入力欄）"></textarea>
+            <p class="demo-hint" data-tooltip="ヒントテキスト（補足説明）">500文字以内でご記入ください</p>
+          </div>
+
+          <!-- エラー状態 -->
+          <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+            <label class="demo-label" data-tooltip="ラベル">電話番号</label>
+            <input type="text" class="demo-input demo-input--error" value="abc-defg" data-tooltip="エラー状態の入力欄">
+            <p class="demo-error-msg" data-tooltip="エラーメッセージ">正しい電話番号の形式で入力してください</p>
+          </div>
+
+          <!-- チェックボックス / ラジオボタン / トグル -->
+          <div class="demo-form-row demo-form-row--checkgroup">
+
+            <fieldset class="demo-fieldset" data-tooltip="フィールドセット（関連するフォーム要素のグループ）">
+              <legend class="demo-legend" data-tooltip="レジェンド（フィールドセットの見出し）">お知らせ</legend>
+              <label class="demo-check-label" data-tooltip="チェックボックスラベル">
+                <input type="checkbox" class="demo-checkbox" data-tooltip="チェックボックス" checked> メールマガジン
+              </label>
+              <label class="demo-check-label" data-tooltip="チェックボックスラベル">
+                <input type="checkbox" class="demo-checkbox" data-tooltip="チェックボックス"> セキュリティ通知
+              </label>
+              <span class="demo-tooltip-wrap" data-tooltip="無効化チェックボックス（disabled）">
+                <label class="demo-check-label">
+                  <input type="checkbox" class="demo-checkbox" disabled> システム通知（固定）
+                </label>
+              </span>
+            </fieldset>
+
+            <fieldset class="demo-fieldset" data-tooltip="フィールドセット（関連するフォーム要素のグループ）">
+              <legend class="demo-legend" data-tooltip="レジェンド（フィールドセットの見出し）">ご利用目的</legend>
+              <label class="demo-check-label" data-tooltip="ラジオボタンラベル">
+                <input type="radio" name="purpose" class="demo-radio" data-tooltip="ラジオボタン" checked> 個人利用
+              </label>
+              <label class="demo-check-label" data-tooltip="ラジオボタンラベル">
+                <input type="radio" name="purpose" class="demo-radio" data-tooltip="ラジオボタン"> 法人利用
+              </label>
+              <label class="demo-check-label" data-tooltip="ラジオボタンラベル">
+                <input type="radio" name="purpose" class="demo-radio" data-tooltip="ラジオボタン"> 教育機関
+              </label>
+            </fieldset>
+
+            <div class="demo-fieldset" data-tooltip="フィールドセット（関連するフォーム要素のグループ）">
+              <p class="demo-legend" data-tooltip="レジェンド（フィールドセットの見出し）">設定</p>
+              <label class="demo-toggle-label" data-tooltip="トグルスイッチラベル">
+                <span class="demo-toggle-wrap" data-tooltip="トグルスイッチ（ON/OFF切り替え）">
+                  <input type="checkbox" class="demo-toggle-input" checked>
+                  <span class="demo-toggle-track"></span>
+                  <span class="demo-toggle-thumb"></span>
+                </span>
+                通知を受け取る
+              </label>
+              <label class="demo-toggle-label" data-tooltip="トグルスイッチラベル">
+                <span class="demo-toggle-wrap" data-tooltip="トグルスイッチ（ON/OFF切り替え）">
+                  <input type="checkbox" class="demo-toggle-input">
+                  <span class="demo-toggle-track"></span>
+                  <span class="demo-toggle-thumb"></span>
+                </span>
+                ダークモード
+              </label>
+            </div>
+
+          </div>
+
+          <!-- レンジスライダー -->
+          <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+            <label class="demo-label" data-tooltip="ラベル">ユーザー数：<span id="range-val">50</span>名</label>
+            <input type="range" class="demo-range" min="1" max="100" value="50" data-tooltip="スライダー（レンジ入力）"
+              oninput="document.getElementById('range-val').textContent=this.value">
+          </div>
+
+          <!-- 検索ボックス -->
+          <div class="demo-form-group" data-tooltip="フォームグループ（ラベル＋入力欄のセット）">
+            <label class="demo-label" data-tooltip="ラベル">キーワード検索</label>
+            <div class="demo-search-wrap" data-tooltip="検索ボックス">
+              <input type="search" class="demo-input demo-input--search" placeholder="検索ワードを入力…" data-tooltip="検索入力欄">
+              <button class="demo-btn demo-btn--primary demo-btn--sm demo-search-btn" data-tooltip="検索ボタン">検索</button>
+            </div>
+          </div>
+
+          <div class="demo-form-actions" data-tooltip="フォームアクションエリア（送信ボタン等）">
+            <button type="reset" class="demo-btn demo-btn--ghost" data-tooltip="リセットボタン">キャンセル</button>
+            <button type="submit" class="demo-btn demo-btn--primary" data-tooltip="送信ボタン（サブミットボタン）">送信する</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ==============================
+           カード
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">カード</div>
+        <div class="demo-card-grid">
+
+          <article class="demo-card" data-tooltip="カード">
+            <div class="demo-card__img" data-tooltip="カード画像">画像エリア</div>
+            <div class="demo-card__body" data-tooltip="カード本文エリア">
+              <span class="demo-badge demo-badge--blue" data-tooltip="バッジ">新着</span>
+              <h3 class="demo-card__title" data-tooltip="カードタイトル">サービス紹介</h3>
+              <p class="demo-card__text" data-tooltip="カード説明文">チームの生産性を高める次世代のプロジェクト管理ツールをご紹介します。</p>
+            </div>
+            <div class="demo-card__footer" data-tooltip="カードフッター">
+              <button class="demo-btn demo-btn--outline demo-btn--sm" data-tooltip="カードアクションボタン">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="demo-card" data-tooltip="カード">
+            <div class="demo-card__img" data-tooltip="カード画像">画像エリア</div>
+            <div class="demo-card__body" data-tooltip="カード本文エリア">
+              <h3 class="demo-card__title" data-tooltip="カードタイトル">料金プラン</h3>
+              <p class="demo-card__text" data-tooltip="カード説明文">月額980円から始められるシンプルな料金体系。チーム規模に合わせて選べます。</p>
+            </div>
+            <div class="demo-card__footer" data-tooltip="カードフッター">
+              <button class="demo-btn demo-btn--outline demo-btn--sm" data-tooltip="カードアクションボタン">詳しく見る</button>
+            </div>
+          </article>
+
+          <article class="demo-card" data-tooltip="カード">
+            <div class="demo-card__img" data-tooltip="カード画像">画像エリア</div>
+            <div class="demo-card__body" data-tooltip="カード本文エリア">
+              <h3 class="demo-card__title" data-tooltip="カードタイトル">導入事例</h3>
+              <p class="demo-card__text" data-tooltip="カード説明文">すでに500社以上が導入済み。各社の活用事例を詳しくご紹介します。</p>
+            </div>
+            <div class="demo-card__footer" data-tooltip="カードフッター">
+              <button class="demo-btn demo-btn--outline demo-btn--sm" data-tooltip="カードアクションボタン">詳しく見る</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ==============================
+           プログレスバー
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">プログレスバー</div>
+        <div class="demo-progress-list">
+          <div class="demo-progress-item">
+            <div class="demo-progress-label-row">
+              <span data-tooltip="プログレスバーラベル">タスク完了率</span>
+              <span data-tooltip="進捗パーセント表示">75%</span>
+            </div>
+            <div class="demo-progress" data-tooltip="プログレスバー（進捗バー）">
+              <div class="demo-progress__bar" style="width:75%" data-tooltip="プログレスバー（塗り部分）"></div>
+            </div>
+          </div>
+          <div class="demo-progress-item">
+            <div class="demo-progress-label-row">
+              <span data-tooltip="プログレスバーラベル">ストレージ使用量</span>
+              <span data-tooltip="進捗パーセント表示">40%</span>
+            </div>
+            <div class="demo-progress demo-progress--green" data-tooltip="プログレスバー（進捗バー）">
+              <div class="demo-progress__bar" style="width:40%" data-tooltip="プログレスバー（塗り部分）"></div>
+            </div>
+          </div>
+          <div class="demo-progress-item">
+            <div class="demo-progress-label-row">
+              <span data-tooltip="プログレスバーラベル">APIリクエスト上限</span>
+              <span data-tooltip="進捗パーセント表示">90%</span>
+            </div>
+            <div class="demo-progress demo-progress--red" data-tooltip="プログレスバー（進捗バー）">
+              <div class="demo-progress__bar" style="width:90%" data-tooltip="プログレスバー（塗り部分）"></div>
+            </div>
+          </div>
+          <div class="demo-progress-item">
+            <div class="demo-progress-label-row">
+              <span data-tooltip="プログレスバーラベル">読み込み中</span>
+            </div>
+            <div class="demo-progress demo-progress--striped" data-tooltip="ストライププログレスバー（アニメーション）">
+              <div class="demo-progress__bar" style="width:60%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==============================
+           アコーディオン
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">アコーディオン</div>
+        <div class="demo-accordion" data-tooltip="アコーディオン（折りたたみコンテンツ）">
+          <details class="demo-accordion__item" open>
+            <summary class="demo-accordion__header" data-tooltip="アコーディオンヘッダー（クリックで開閉）">
+              無料トライアルはどのくらい使えますか？
+              <span class="demo-accordion__icon">▾</span>
+            </summary>
+            <div class="demo-accordion__body" data-tooltip="アコーディオンパネル（展開コンテンツ）">
+              14日間、すべての機能を無料でご利用いただけます。クレジットカードの登録は不要です。
+            </div>
+          </details>
+          <details class="demo-accordion__item">
+            <summary class="demo-accordion__header" data-tooltip="アコーディオンヘッダー（クリックで開閉）">
+              解約はいつでもできますか？
+              <span class="demo-accordion__icon">▾</span>
+            </summary>
+            <div class="demo-accordion__body" data-tooltip="アコーディオンパネル（展開コンテンツ）">
+              はい、月単位でいつでも解約可能です。違約金などは一切かかりません。
+            </div>
+          </details>
+          <details class="demo-accordion__item">
+            <summary class="demo-accordion__header" data-tooltip="アコーディオンヘッダー（クリックで開閉）">
+              複数のチームで利用できますか？
+              <span class="demo-accordion__icon">▾</span>
+            </summary>
+            <div class="demo-accordion__body" data-tooltip="アコーディオンパネル（展開コンテンツ）">
+              エンタープライズプランでは複数チームの管理が可能です。詳しくはお問い合わせください。
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <!-- ==============================
+           テーブル
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">テーブル</div>
+        <div class="demo-table-wrap" data-tooltip="テーブルラッパー（横スクロール対応）">
+          <table class="demo-table" data-tooltip="テーブル（表）">
+            <thead class="demo-table__head" data-tooltip="テーブルヘッダー行">
+              <tr>
+                <th class="demo-table__th" data-tooltip="テーブルヘッダーセル（th）">プラン</th>
+                <th class="demo-table__th" data-tooltip="テーブルヘッダーセル（th）">月額</th>
+                <th class="demo-table__th" data-tooltip="テーブルヘッダーセル（th）">ユーザー数</th>
+                <th class="demo-table__th" data-tooltip="テーブルヘッダーセル（th）">ストレージ</th>
+                <th class="demo-table__th" data-tooltip="テーブルヘッダーセル（th）">操作</th>
+              </tr>
+            </thead>
+            <tbody data-tooltip="テーブルボディ（データ行）">
+              <tr class="demo-table__tr" data-tooltip="テーブル行（tr）">
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">フリー</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">¥0</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">5名</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">5GB</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">
+                  <button class="demo-btn demo-btn--outline demo-btn--sm" data-tooltip="テーブル内アクションボタン">選択</button>
+                </td>
+              </tr>
+              <tr class="demo-table__tr demo-table__tr--active" data-tooltip="テーブル行（アクティブ状態）">
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">スタンダード</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">¥980</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">20名</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">50GB</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">
+                  <button class="demo-btn demo-btn--primary demo-btn--sm" data-tooltip="テーブル内アクションボタン（強調）">契約中</button>
+                </td>
+              </tr>
+              <tr class="demo-table__tr" data-tooltip="テーブル行（tr）">
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">エンタープライズ</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">要相談</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">無制限</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">無制限</td>
+                <td class="demo-table__td" data-tooltip="テーブルデータセル（td）">
+                  <button class="demo-btn demo-btn--outline demo-btn--sm" data-tooltip="テーブル内アクションボタン">お問い合わせ</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ==============================
+           ページネーション
+           ============================== -->
+      <div class="demo-section demo-section--light">
+        <div class="demo-section__label">ページネーション</div>
+        <nav class="demo-pagination" data-tooltip="ページネーション（ページ送りナビゲーション）" aria-label="ページ">
+          <button class="demo-page-btn" data-tooltip="前のページボタン" aria-label="前へ">‹</button>
+          <button class="demo-page-btn" data-tooltip="ページ番号ボタン">1</button>
+          <button class="demo-page-btn demo-page-btn--active" data-tooltip="現在のページ（アクティブ）" aria-current="page">2</button>
+          <button class="demo-page-btn" data-tooltip="ページ番号ボタン">3</button>
+          <button class="demo-page-btn demo-page-btn--ellipsis" data-tooltip="省略記号（省略ページ）">…</button>
+          <button class="demo-page-btn" data-tooltip="ページ番号ボタン">10</button>
+          <button class="demo-page-btn" data-tooltip="次のページボタン" aria-label="次へ">›</button>
+        </nav>
+      </div>
+
+      <!-- ==============================
+           モーダル
+           ============================== -->
+      <div class="demo-section">
+        <div class="demo-section__label">モーダル</div>
+        <div class="demo-modal-trigger-area">
+          <button class="demo-btn demo-btn--primary" id="open-demo-modal" data-tooltip="モーダルを開くトリガーボタン">モーダルを開く</button>
+          <p class="demo-hint" style="margin-top:0.5rem" data-tooltip="補足テキスト">ボタンをクリックするとモーダルが表示されます</p>
+        </div>
+      </div>
+
+      <!-- ==============================
+           フッター
+           ============================== -->
+      <footer class="demo-footer" data-tooltip="フッター">
+        <div class="demo-footer__inner">
+          <div class="demo-footer__col" data-tooltip="フッターカラム">
+            <p class="demo-footer__brand" data-tooltip="フッターロゴ・ブランド名">SampleLP</p>
+            <p class="demo-footer__copy" data-tooltip="コピーライト表記">&copy; 2024 SampleLP Inc.</p>
+          </div>
+          <div class="demo-footer__col" data-tooltip="フッターカラム">
+            <p class="demo-footer__heading" data-tooltip="フッター見出し">サービス</p>
+            <ul class="demo-footer__links" data-tooltip="フッターリンクリスト">
+              <li><a href="#" data-tooltip="フッターリンク">機能紹介</a></li>
+              <li><a href="#" data-tooltip="フッターリンク">料金プラン</a></li>
+              <li><a href="#" data-tooltip="フッターリンク">導入事例</a></li>
+            </ul>
+          </div>
+          <div class="demo-footer__col" data-tooltip="フッターカラム">
+            <p class="demo-footer__heading" data-tooltip="フッター見出し">サポート</p>
+            <ul class="demo-footer__links" data-tooltip="フッターリンクリスト">
+              <li><a href="#" data-tooltip="フッターリンク">ヘルプセンター</a></li>
+              <li><a href="#" data-tooltip="フッターリンク">お問い合わせ</a></li>
+              <li><a href="#" data-tooltip="フッターリンク">プライバシーポリシー</a></li>
+            </ul>
+          </div>
+          <div class="demo-footer__col" data-tooltip="フッターカラム">
+            <p class="demo-footer__heading" data-tooltip="フッター見出し">SNS</p>
+            <div class="demo-footer__sns" data-tooltip="SNSリンクエリア">
+              <a href="#" class="demo-footer__sns-btn" data-tooltip="SNSリンクボタン">X</a>
+              <a href="#" class="demo-footer__sns-btn" data-tooltip="SNSリンクボタン">in</a>
+              <a href="#" class="demo-footer__sns-btn" data-tooltip="SNSリンクボタン">gh</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+    </div><!-- /lp-canvas -->
+  </div><!-- /lp-demo-wrap -->
+
+  <!-- モーダル本体 -->
+  <div class="demo-modal-backdrop" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title" hidden>
+    <div class="demo-modal-panel" data-tooltip="モーダルパネル（ダイアログ）">
+      <div class="demo-modal-header" data-tooltip="モーダルヘッダー">
+        <h2 class="demo-modal-title" id="demo-modal-title" data-tooltip="モーダルタイトル">確認ダイアログ</h2>
+        <button class="demo-modal-close" id="close-demo-modal" data-tooltip="モーダルを閉じるボタン（×）" aria-label="閉じる">×</button>
+      </div>
+      <div class="demo-modal-body" data-tooltip="モーダル本文エリア">
+        <p>これはモーダルダイアログです。ユーザーの注意を引く重要な情報や確認操作に使用します。</p>
+        <div class="demo-modal-content-example">
+          <input type="text" class="demo-input" placeholder="入力例" data-tooltip="モーダル内テキストボックス">
+        </div>
+      </div>
+      <div class="demo-modal-footer" data-tooltip="モーダルフッター（アクションボタンエリア）">
+        <button class="demo-btn demo-btn--ghost" id="cancel-demo-modal" data-tooltip="キャンセルボタン">キャンセル</button>
+        <button class="demo-btn demo-btn--primary" id="confirm-demo-modal" data-tooltip="確認ボタン（確定アクション）">確認する</button>
+      </div>
+      <div class="demo-modal-overlay-note" data-tooltip="モーダルオーバーレイ（背景暗幕）" style="display:none"></div>
+    </div>
+  </div>
+
+  <!-- サイトフッター -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-brand">用語集</span>
+      <p>&copy; <a href="https://www.sejuku.net/corp/" target="_blank" rel="noopener noreferrer">株式会社SAMURAI</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // タブ切り替え
+    document.querySelectorAll('.demo-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        btn.closest('.demo-tabs').querySelectorAll('.demo-tab').forEach(b => b.classList.remove('demo-tab--active'));
+        btn.classList.add('demo-tab--active');
+        btn.closest('.demo-tabs').querySelectorAll('.demo-tab-panel').forEach(p => p.classList.remove('demo-tab-panel--active'));
+        document.getElementById(target).classList.add('demo-tab-panel--active');
+      });
+    });
+
+    // モーダル開閉
+    const modal = document.getElementById('demo-modal');
+    document.getElementById('open-demo-modal').addEventListener('click', () => {
+      modal.hidden = false;
+      document.body.style.overflow = 'hidden';
+    });
+    ['close-demo-modal', 'cancel-demo-modal', 'confirm-demo-modal'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener('click', closeModal);
+    });
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+    function closeModal() {
+      modal.hidden = true;
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+    // トースト通知の閉じる
+    document.querySelector('.demo-toast__close').addEventListener('click', function() {
+      this.closest('.demo-toast').style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
